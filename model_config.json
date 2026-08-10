@@ -1,0 +1,20 @@
+{
+    "project_name": "Pneumonia Detection from Chest X-Ray Images",
+    "model": "VGG16 Transfer Learning",
+    "image_size": [
+        224,
+        224
+    ],
+    "channels": 3,
+    "classes": {
+        "0": "NORMAL",
+        "1": "PNEUMONIA"
+    },
+    "threshold": 0.5,
+    "preprocessing": "tensorflow.keras.applications.vgg16.preprocess_input",
+    "test_accuracy": 0.8926,
+    "test_precision": 0.8949,
+    "test_recall": 0.9385,
+    "test_f1_score": 0.9161,
+    "test_roc_auc": 0.9521
+}
